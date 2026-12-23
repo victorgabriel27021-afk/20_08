@@ -1,0 +1,30 @@
+
+[
+    {
+        "id": 1,
+        "titulo": "Mais um Natal, nós dois.",
+        "data": "25.12.2026",
+        "categoria": "Natal",
+        "descricao": "Mais um capítulo da nossa história.",
+        "tema": "natal",
+        "conteudo": [
+            "Meu amor,",
+            "Mais um Natal juntos...",
+            "Feliz Natal, meu amor."
+        ],
+        "assinatura": "Com amor, Victor."
+    },
+    {
+        "id": 2,
+        "titulo": "As flores que não pude colher.",
+        "data": "",
+        "categoria": "Um presente especial",
+        "descricao": "Mesmo de longe, ainda te dou flores.",
+        "tema": "flores",
+        "conteudo": [
+            "Meu amor,",
+            "Você sabe que sempre que encontro uma florzinha pelo caminho, lembro de você..."
+        ],
+        "assinatura": "Com amor, Victor."
+    }
+]
