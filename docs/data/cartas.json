@@ -2,6 +2,7 @@
 [
     {
         "id": 1,
+        "bloqueada": false,
         "titulo": "Mais um Natal, nós dois.",
         "data": "25.12.2026",
         "categoria": "Natal",
@@ -16,15 +17,16 @@
     },
     {
         "id": 2,
-        "titulo": "As flores que não pude colher.",
+        "bloqueada": true,
+        "titulo": "Bloqueada.",
         "data": "",
-        "categoria": "Um presente especial",
-        "descricao": "Mesmo de longe, ainda te dou flores.",
-        "tema": "flores",
+        "categoria": "Uma surpresa",
+        "descricao": "Algumas coisas precisam esperar pelo momento certo.",
+        "tema": "padrao",
         "conteudo": [
             "Meu amor,",
             "Você sabe que sempre que encontro uma florzinha pelo caminho, lembro de você..."
         ],
-        "assinatura": "Com amor, Victor."
+        "assinatura": ""
     }
 ]

@@ -1,0 +1,95 @@
+
+/* ANIMAÇÃO DO ENVELOPE */
+
+.envelope-flap {
+    transform-origin: top center;
+    transition: transform 0.7s ease;
+    backface-visibility: hidden;
+}
+
+.envelope-seal {
+    transition: opacity 0.3s ease,
+                transform 0.3s ease;
+}
+
+.letter-card.opening .envelope {
+    transform: rotate(0deg) scale(1.08);
+}
+
+.letter-card.opening .envelope-seal {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+}
+
+.letter-card.opening .envelope-flap {
+    transform: rotateX(180deg);
+    transition-delay: 0.25s;
+}
+
+/* ABERTURA DA JANELA */
+
+.letter-modal {
+    animation: fadeIn 0.5s ease both;
+}
+
+.letter-paper {
+    animation: paperReveal 0.8s ease both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes paperReveal {
+    from {
+        opacity: 0;
+        transform: translateY(80px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* APARECIMENTO DO TEXTO */
+
+.paper-content,
+.paper-signature {
+    animation: textReveal 1s ease 0.5s both;
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+    .letter-modal,
+    .letter-paper,
+    .paper-content,
+    .paper-signature {
+        animation: none;
+    }
+
+    .envelope,
+    .envelope-flap,
+    .envelope-seal {
+        transition: none;
+    }
+}
